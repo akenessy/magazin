@@ -1,0 +1,18 @@
+body {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: var(--dark-background);
+    margin: 0px 50px;
+}
+a {
+    transition: opacity .3s ease;
+}
+a:hover {
+    opacity: 0.5;
+}
+main {
+    padding-top: 100px;
+    min-height: 77vh;
+}

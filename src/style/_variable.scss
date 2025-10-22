@@ -1,0 +1,18 @@
+:root {
+    --dark-background: #1f1f1f;
+    --dark-card-background: #4B4B4B;
+    --dark-nohover-items: #CCCCCC;
+    --dark-item-text-color: #fff;
+    --tags-color: #D9FFF8;
+    --dark-tags-background: #7D7D7D;
+    --dark-theme-shadow: rgba(255, 255, 255, 0.2);
+}
+body.light-theme {
+    --dark-card-background: #f0f0f0;
+    --dark-background: #f0f0f0;
+    --dark-nohover-items: #CCCCCC;
+    --dark-item-text-color: #333333;
+    --tags-color: #f00573;
+    --dark-tags-background: #feffff;
+    --dark-theme-shadow: rgba(0, 0, 0, 0.2)
+}
